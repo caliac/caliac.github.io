@@ -129,7 +129,7 @@ h3 { font-size: clamp(23px, 2.5vw, 31px); margin-bottom: 12px; }
 .hero-copy { position: relative; z-index: 1; }
 .hero-name {
   font-family: var(--serif); font-weight: 600; color: var(--aubergine);
-  font-size: clamp(76px, 15vw, 190px); letter-spacing: -.085em;
+  font-size: clamp(76px, 15vw, 190px); letter-spacing: -.040em;
   line-height: .88; margin: 0 0 30px; overflow-wrap: anywhere;
 }
 .hero-description { max-width: 430px; color: #5D585E; font-size: 18px; }
