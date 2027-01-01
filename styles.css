@@ -132,7 +132,7 @@ h3 { font-size: clamp(23px, 2.5vw, 31px); margin-bottom: 12px; }
   font-size: clamp(76px, 15vw, 190px); letter-spacing: -.040em;
   line-height: .88; margin: 0 0 30px; overflow-wrap: anywhere;
 }
-.hero-description { max-width: 430px; color: #5D585E; font-size: 18px; }
+.hero-description { max-width: 600px; color: #5D585E; font-size: 15px; }
 .hero-actions { display: flex; gap: 12px; flex-wrap: wrap; margin-top: 30px; }
 .hero-art {
   min-height: 430px; height: min(48vw, 550px); position: relative;
