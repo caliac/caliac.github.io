@@ -190,7 +190,7 @@ h3 { font-size: clamp(23px, 2.5vw, 31px); margin-bottom: 12px; }
 }
 .card-front { background: #D4CEC3; display: flex; flex-direction: column; justify-content: space-between; }
 .card-image-placeholder {
-  flex: 1; min-height: 220px; display: grid; place-items: center;
+  flex: 1; min-height: 220px; object-fit: cover; display: grid; place-items: center;
   color: rgba(41,38,43,.65); font-family: var(--serif); font-size: 22px;
   background: linear-gradient(145deg, #D4CEC3, #C5C0B5);
 }
