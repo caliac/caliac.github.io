@@ -156,7 +156,7 @@ h3 { font-size: clamp(23px, 2.5vw, 31px); margin-bottom: 12px; }
 .hero-art-caption { position: absolute; bottom: 18px; left: 20px; z-index: 1; color: var(--ink); }
 
 .hero-img {
-  width: 400px;
+  width: 325px;
   height: auto;
   border-radius: 25px;
   border: 8px solid var(--sage);
