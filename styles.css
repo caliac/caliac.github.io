@@ -159,7 +159,7 @@ h3 { font-size: clamp(23px, 2.5vw, 31px); margin-bottom: 12px; }
   width: 400px;
   height: auto;
   border-radius: 25px;
-  border: 8px solid #A1A68A;
+  border: 8px solid var(--sage);
   display: block;
 }
 
